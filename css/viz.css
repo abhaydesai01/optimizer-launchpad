@@ -369,3 +369,6 @@ mark { background: rgba(var(--g), .16); color: var(--green); padding: 0 .2em; bo
   .bgrid:not(.bgrid--3) > .bc:nth-child(5), .bgrid:not(.bgrid--3) > .bc:nth-child(6) { grid-column: span 3; }
   .bc--feat .bc__art { min-height: 340px; }
 }
+/* screenshots inside articles */
+.post-fig { margin: 1.8em 0; }
+.post-fig img { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--glass-rim); box-shadow: 0 14px 40px -24px rgba(0, 0, 0, .35); }

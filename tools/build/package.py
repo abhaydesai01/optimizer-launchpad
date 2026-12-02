@@ -12,7 +12,7 @@ from pathlib import Path
 SRC = Path(__file__).resolve().parents[2]
 OUT = SRC.parent / "optimizer360-deploy"
 FILES = ["index.html", "404.html", "favicon.ico", "robots.txt", "sitemap.xml", "llms.txt", "llms-full.txt", "_redirects", "site.webmanifest"]
-DIRS = ["css", "js", "assets", "solutions", "industries", "platform", "results", "blog", "glossary", "faq", "about", "careers", "contact", "privacy", "terms", ".well-known"]
+DIRS = ["css", "js", "assets", "images", "solutions", "industries", "platform", "results", "blog", "glossary", "faq", "about", "careers", "contact", "privacy", "terms", ".well-known"]
 SKIP = {
     "assets/film/clips", "assets/film/raw",          # source footage, not used by any page
     "assets/platform/command-center.webp", "assets/platform/ai-visibility.webp", "assets/platform/prompt-intelligence.webp",
@@ -27,6 +27,9 @@ HEADERS = """/*
 
 /assets/*
   Cache-Control: public, max-age=31536000, immutable
+
+/images/*
+  Cache-Control: public, max-age=2592000
 
 /css/*
   Cache-Control: public, max-age=0, must-revalidate

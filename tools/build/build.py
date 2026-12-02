@@ -285,7 +285,7 @@ def schema(p, pages, trail):
     if typ == "Article":
         art = p.get("article", {})
         is_blog = p["path"].startswith("/blog/")
-        g.append({"@type": "BlogPosting" if is_blog else "Article", "@id": url + "#article", "headline": p["title"], "description": p["description"], "datePublished": art.get("published", TODAY), "dateModified": TODAY, "author": {"@id": ORG}, "publisher": {"@id": ORG}, "mainEntityOfPage": {"@id": url + "#page"}, "image": SITE + "/assets/logo/social-avatar.png", "keywords": ", ".join(p.get("keywords", [])), "inLanguage": "en"})
+        g.append({"@type": "BlogPosting" if is_blog else "Article", "@id": url + "#article", "headline": p["title"], "description": p["description"], "datePublished": art.get("published", TODAY), "dateModified": art.get("modified", TODAY), "author": ({"@type": "Person", "name": art["author_name"], "jobTitle": art.get("author_role", ""), "worksFor": {"@id": ORG}} if art.get("author_name") else {"@id": ORG}), "publisher": {"@id": ORG}, "mainEntityOfPage": {"@id": url + "#page"}, "image": [SITE + i for i in art["images"]] if art.get("images") else SITE + "/assets/logo/social-avatar.png", "keywords": ", ".join(p.get("keywords", [])), "inLanguage": "en"})
     if typ == "DefinedTermSet":
         terms = [it for b in p.get("sections", []) if b.get("type") == "terms" for it in b.get("items", [])]
         g.append({"@type": "DefinedTermSet", "@id": url + "#terms", "name": "GEO glossary", "hasDefinedTerm": [{"@type": "DefinedTerm", "@id": url + "#" + it["id"], "name": it["t"], "description": strip(it["d"]), "url": url + "#" + it["id"]} for it in terms]})
@@ -366,7 +366,7 @@ def render(p, pages):
         a = p.get("article", {})
         d = a.get("published", TODAY)
         nice = re.sub(r"(\d{4})-(\d{2})-(\d{2})", lambda m: f"{int(m.group(3))} {['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][int(m.group(2)) - 1]} {m.group(1)}", d)
-        meta = f'<p class="pg-meta"><time datetime="{d}">{nice}</time><span>{a.get("minutes", 5)} min read</span><span>By the Optimizer360 team</span></p>'
+        meta = f'<p class="pg-meta"><time datetime="{d}">{nice}</time><span>{a.get("minutes", 5)} min read</span><span>By {esc(a.get("author") or "the Optimizer360 team")}</span></p>'
     answer = f'<div class="pg-answer"><span>The short answer</span><p>{p["answer"]}</p></div>' if p.get("answer") else ""
     d = DIRECTION.get(p["path"], {})
     viz = ""

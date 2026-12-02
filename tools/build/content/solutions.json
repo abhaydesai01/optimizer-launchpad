@@ -355,7 +355,7 @@
       },
       {
         "type": "callout",
-        "html": "<p><strong>What we won't promise:</strong> guaranteed rankings, a fixed position in ChatGPT, or a set number of mentions. No one controls these engines. We will not write fake reviews, post as fake customers or make promotional Wikipedia edits. We do the rigorous work, log every change and show you each week what moved. Read <a href=\"/blog/what-an-ai-visibility-audit-includes/\">what an AI visibility audit includes</a> to see how we keep ourselves honest.</p>"
+        "html": "<p><strong>What we won't promise:</strong> guaranteed rankings, a fixed position in ChatGPT, or a set number of mentions. No one controls these engines. We will not write fake reviews, post as fake customers or make promotional Wikipedia edits. We do the rigorous work, log every change and show you each week what moved. Read <a href=\"/blog/what-an-ai-visibility-audit-includes/\">what an AI visibility audit includes</a> to see how we keep ourselves honest.</p>\n<p>See <a href=\"/blog/geo-tool-india/\">how our GEO tool works</a>.</p>"
       }
     ],
     "faqs": [
@@ -1442,7 +1442,7 @@
       },
       {
         "q": "Which AI engines does Optimizer GEO track?",
-        "a": "Eight: ChatGPT, Gemini, Claude, Grok, Perplexity, Kimi, Microsoft Copilot and Google AI Overviews. Each is measured separately because each favours different sources."
+        "a": "Eight: ChatGPT, Gemini, Claude, Grok, Perplexity, Kimi, Microsoft Copilot and Google AI Overviews. Each is measured separately because each favours different sources. Comparing tools? Read our <a href=\"/blog/geo-tool-india/\">GEO tool guide for India</a>."
       },
       {
         "q": "Is there search volume for AI prompts?",
@@ -1461,7 +1461,8 @@
       "/solutions/geo/",
       "/blog/what-an-ai-visibility-audit-includes/",
       "/glossary/",
-      "/results/real-estate-ai-visibility/"
+      "/results/real-estate-ai-visibility/",
+      "/blog/geo-tool-india/"
     ]
   }
 ]

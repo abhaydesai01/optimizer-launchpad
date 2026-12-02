@@ -26,7 +26,7 @@
       {
         "type": "prose",
         "h2": "Which guide should you read first?",
-        "html": "<ul>\n<li><a href=\"/blog/generative-engine-optimization/\">What is GEO (generative engine optimisation)? A plain guide</a>. GEO, or generative engine optimisation, is how a business gets named in AI answers from ChatGPT, Gemini and Google AI Overviews. What it is, what works, what it cannot do.</li>\n<li><a href=\"/blog/geo-vs-seo-vs-aeo/\">AEO vs GEO vs SEO: what is the difference?</a>. SEO ranks pages, AEO makes you the direct answer, GEO gets you named in AI answers. What AEO means, how the three differ, and what to do first.</li>\n<li><a href=\"/blog/is-seo-dead-now-with-ai/\">Is SEO dead now with AI? What the data says</a>. AI answers have changed how people click, but SEO is not dead. What Pew, Ahrefs, Seer Interactive and Google's own guidance show, and what to do about it.</li>\n<li><a href=\"/blog/mentioned-vs-cited/\">Mentioned vs Cited in AI Answers: The 4 States Your Brand Can Be In</a>. AI engines often name your brand without linking it, or link it without naming it. See the 4 states and how to fix each.</li>\n<li><a href=\"/blog/how-ai-engines-choose-brands-to-cite/\">How AI engines choose which brands to cite</a>. Generative engines cite brands they can retrieve, understand and trust. There is no paid slot. Here is the honest picture of how that choice is made.</li>\n<li><a href=\"/blog/how-to-get-cited-by-ai-engines/\">How to get cited by AI engines (without guarantees)</a>. A practical GEO process for earning AI citations: baseline prompts, answer-first pages, schema, crawl access, sources, and weekly verification. No guarantees.</li>\n<li><a href=\"/blog/how-to-do-seo-for-chatgpt/\">How to do SEO for ChatGPT: what actually helps</a>. How to get your business found in ChatGPT search: let OpenAI's search crawler in, be clear and consistent across the web, and check what ChatGPT says.</li>\n<li><a href=\"/blog/what-is-llm-seo/\">What is LLM SEO? A plain guide for brands</a>. LLM SEO means helping AI tools built on large language models find and describe your brand correctly. What it is, how it differs from SEO, and what to do.</li>\n<li><a href=\"/blog/what-an-ai-visibility-audit-includes/\">What an AI visibility audit includes</a>. An Optimizer360.ai audit runs your buyer prompts across five AI engines and records mentions, citations, gaps and what it would take to earn the answer. Confidential, verifiable, no fabricated data.</li>\n<li><a href=\"/blog/when-ai-gets-your-brand-wrong/\">When AI gets your brand wrong: how to find and fix inaccurate answers</a>. An AI answer can be confident and wrong. Here is where inaccurate brand descriptions come from, how to find them, and how to correct them at the source.</li>\n<li><a href=\"/blog/llms-txt-and-robots-txt-for-ai-crawlers/\">llms.txt and robots.txt for AI crawlers</a>. How to allow GPTBot, ClaudeBot, PerplexityBot and Google-Extended in robots.txt, and what an honest llms.txt should contain. No ranking promises.</li>\n<li><a href=\"/blog/questions-to-ask-before-hiring-a-geo-firm/\">Eight questions to ask before hiring a GEO firm</a>. GEO is new, and it is hard to tell a serious partner from a glossy pitch. Eight questions to ask any firm, including us, and what good answers sound like.</li>\n<li><a href=\"/blog/profound-vs-peec-ai-enterprise/\">Profound vs Peec AI: A Complete Comparison for Enterprise Teams (2026)</a>. Compare Profound vs Peec AI for enterprise: 2026 pricing, AI engines tracked, SOC 2 and SSO security, agents and reviews, plus which tool fits your team.</li>\n<li><a href=\"/blog/optimizer360-vs-peec-ai/\">Peec AI vs Optimizer360 AI: Which One Tracks and Fixes Your AI Visibility?</a>. Peec AI vs Optimizer360 AI: Peec AI tracks 3 AI engines on standard plans. Optimizer360 AI tracks 8, runs up to 1,000 prompts a day and ships the fixes.</li>\n<li><a href=\"/blog/optimizer360-vs-profound/\">Optimizer360.ai vs Profound vs Peec AI: managed service or software?</a>. Profound and Peec AI are self-service AI visibility software. Optimizer360.ai is a managed GEO engagement. How they differ, what each costs, and when each fits.</li>\n<li><a href=\"/blog/profound-alternatives/\">Profound alternatives: options with public pricing</a>. Alternatives to Profound compared on published pricing, engines and enterprise features, and when a managed service is the better choice.</li>\n<li><a href=\"/blog/peec-ai-alternatives/\">Peec AI alternatives: compared by price and fit</a>. Alternatives to Peec AI compared on published prices, prompts and engines, with the cost per 1,000 AI answers and when a managed service fits better.</li>\n<li><a href=\"/blog/geo-tool-india/\">AI SEO and GEO services in India | Mumbai</a>. Optimizer360.ai is a Mumbai-based generative engine optimisation (GEO) firm helping brands in India get named and described correctly in AI answers.</li>\n<li><a href=\"/blog/product-data-ai-shopping/\">Product data and AI shopping: what engines read</a>. When shoppers ask AI what to buy, the answer rests on your product data. Here’s what Google and OpenAI say merchants should share, plus a simple checklist.</li>\n<li><a href=\"/blog/trust-led-categories-evidence-ai-can-check/\">Trust-led brands and AI answers: evidence engines can check</a>. When a buyer asks AI whether a hospital, bank or school can be trusted, evidence decides the answer. Here is what Google says about trust, and a simple plan.</li>\n</ul>"
+        "html": "<ul>\n<li><a href=\"/blog/generative-engine-optimization/\">What is GEO (generative engine optimisation)? A plain guide</a>. GEO, or generative engine optimisation, is how a business gets named in AI answers from ChatGPT, Gemini and Google AI Overviews. What it is, what works, what it cannot do.</li>\n<li><a href=\"/blog/geo-vs-seo-vs-aeo/\">AEO vs GEO vs SEO: what is the difference?</a>. SEO ranks pages, AEO makes you the direct answer, GEO gets you named in AI answers. What AEO means, how the three differ, and what to do first.</li>\n<li><a href=\"/blog/is-seo-dead-now-with-ai/\">Is SEO dead now with AI? What the data says</a>. AI answers have changed how people click, but SEO is not dead. What Pew, Ahrefs, Seer Interactive and Google's own guidance show, and what to do about it.</li>\n<li><a href=\"/blog/mentioned-vs-cited/\">Mentioned vs Cited in AI Answers: The 4 States Your Brand Can Be In</a>. AI engines often name your brand without linking it, or link it without naming it. See the 4 states and how to fix each.</li>\n<li><a href=\"/blog/how-ai-engines-choose-brands-to-cite/\">How AI engines choose which brands to cite</a>. Generative engines cite brands they can retrieve, understand and trust. There is no paid slot. Here is the honest picture of how that choice is made.</li>\n<li><a href=\"/blog/how-to-get-cited-by-ai-engines/\">How to get cited by AI engines (without guarantees)</a>. A practical GEO process for earning AI citations: baseline prompts, answer-first pages, schema, crawl access, sources, and weekly verification. No guarantees.</li>\n<li><a href=\"/blog/how-to-do-seo-for-chatgpt/\">How to do SEO for ChatGPT: what actually helps</a>. How to get your business found in ChatGPT search: let OpenAI's search crawler in, be clear and consistent across the web, and check what ChatGPT says.</li>\n<li><a href=\"/blog/what-is-llm-seo/\">What is LLM SEO? A plain guide for brands</a>. LLM SEO means helping AI tools built on large language models find and describe your brand correctly. What it is, how it differs from SEO, and what to do.</li>\n<li><a href=\"/blog/what-an-ai-visibility-audit-includes/\">What an AI visibility audit includes</a>. An Optimizer360.ai audit runs your buyer prompts across five AI engines and records mentions, citations, gaps and what it would take to earn the answer. Confidential, verifiable, no fabricated data.</li>\n<li><a href=\"/blog/when-ai-gets-your-brand-wrong/\">When AI gets your brand wrong: how to find and fix inaccurate answers</a>. An AI answer can be confident and wrong. Here is where inaccurate brand descriptions come from, how to find them, and how to correct them at the source.</li>\n<li><a href=\"/blog/llms-txt-and-robots-txt-for-ai-crawlers/\">llms.txt and robots.txt for AI crawlers</a>. How to allow GPTBot, ClaudeBot, PerplexityBot and Google-Extended in robots.txt, and what an honest llms.txt should contain. No ranking promises.</li>\n<li><a href=\"/blog/questions-to-ask-before-hiring-a-geo-firm/\">Eight questions to ask before hiring a GEO firm</a>. GEO is new, and it is hard to tell a serious partner from a glossy pitch. Eight questions to ask any firm, including us, and what good answers sound like.</li>\n<li><a href=\"/blog/profound-vs-peec-ai-enterprise/\">Profound vs Peec AI: A Complete Comparison for Enterprise Teams (2026)</a>. Compare Profound vs Peec AI for enterprise: 2026 pricing, AI engines tracked, SOC 2 and SSO security, agents and reviews, plus which tool fits your team.</li>\n<li><a href=\"/blog/optimizer360-vs-peec-ai/\">Peec AI vs Optimizer360 AI: Which One Tracks and Fixes Your AI Visibility?</a>. Peec AI vs Optimizer360 AI: Peec AI tracks 3 AI engines on standard plans. Optimizer360 AI tracks 8, runs up to 1,000 prompts a day and ships the fixes.</li>\n<li><a href=\"/blog/optimizer360-vs-profound/\">Optimizer360.ai vs Profound vs Peec AI: managed service or software?</a>. Profound and Peec AI are self-service AI visibility software. Optimizer360.ai is a managed GEO engagement. How they differ, what each costs, and when each fits.</li>\n<li><a href=\"/blog/profound-alternatives/\">Profound alternatives: options with public pricing</a>. Alternatives to Profound compared on published pricing, engines and enterprise features, and when a managed service is the better choice.</li>\n<li><a href=\"/blog/peec-ai-alternatives/\">Peec AI alternatives: compared by price and fit</a>. Alternatives to Peec AI compared on published prices, prompts and engines, with the cost per 1,000 AI answers and when a managed service fits better.</li>\n<li><a href=\"/blog/geo-tool-india/\">Best GEO Tools in India: 7 Picks for AI Visibility</a>. A GEO tool shows how ChatGPT, Gemini and other AI engines describe your brand. See the 7 best GEO tools in India, with plans, limits and trade-offs.</li>\n<li><a href=\"/blog/product-data-ai-shopping/\">Product data and AI shopping: what engines read</a>. When shoppers ask AI what to buy, the answer rests on your product data. Here’s what Google and OpenAI say merchants should share, plus a simple checklist.</li>\n<li><a href=\"/blog/trust-led-categories-evidence-ai-can-check/\">Trust-led brands and AI answers: evidence engines can check</a>. When a buyer asks AI whether a hospital, bank or school can be trusted, evidence decides the answer. Here is what Google says about trust, and a simple plan.</li>\n</ul>"
       }
     ],
     "faqs": [
@@ -147,94 +147,6 @@
       "minutes": 4,
       "category": "GEO explainer",
       "glyph": "answer"
-    }
-  },
-  {
-    "path": "/blog/geo-tool-india/",
-    "title": "AI SEO and GEO services in India | Mumbai",
-    "description": "Optimizer360.ai is a Mumbai-based generative engine optimisation (GEO) firm helping brands in India get named and described correctly in AI answers.",
-    "keywords": [
-      "geo tool india",
-      "vertical",
-      "generative engine optimisation",
-      "GEO",
-      "AI search",
-      "AI visibility"
-    ],
-    "schema": "Article",
-    "eyebrow": "Blog · Vertical",
-    "h1": "AI SEO and GEO services in India | Mumbai",
-    "lede": "Optimizer360.ai is a Mumbai-based generative engine optimisation (GEO) firm helping brands in India get named and described correctly in AI answers.",
-    "answer": "Yes. Optimizer360.ai is a generative engine optimisation (GEO) firm based in Mumbai, India, and it offers GEO and AI search visibility services to brands in India and abroad. GEO is the work of getting a business named, and described correctly, in answers from AI tools such as ChatGPT, Gemini and Google AI Overviews.",
-    "sections": [
-      {
-        "type": "prose",
-        "html": "<p>Optimizer360.ai has an office in Mumbai:</p>\n<p>1st Floor, Provogue House, 105/106, Off New Link Rd, Veera Desai Industrial Estate, Andheri West, Mumbai, Maharashtra 400053, India.</p>\n<p>You can also find us on <a href=\"https://share.google/rJWDB6ofoXqJMEwiU\" rel=\"noopener\">Google</a>, <a href=\"https://www.linkedin.com/company/optimizer360ai/\" rel=\"noopener\">LinkedIn</a>, <a href=\"https://www.instagram.com/optimizer360ai/\" rel=\"noopener\">Instagram</a> and <a href=\"https://www.facebook.com/people/Optimizer-AI/61594958716542/\" rel=\"noopener\">Facebook</a>, or write to <a href=\"mailto:hello@optimizer360.ai\">hello@optimizer360.ai</a>.</p>",
-        "h2": "Where we are"
-      },
-      {
-        "type": "prose",
-        "html": "<p>Every engagement follows the same order:</p>\n<ol>\n<li><strong>A baseline audit.</strong> We ask the questions your buyers ask on the AI tools and record what is said about you: whether you are named, whether you are cited, and whether the description is correct.</li>\n<li><strong>A plan from the gaps.</strong> We list the questions where your brand is missing or described wrongly.</li>\n<li><strong>The work.</strong> Clear, client-approved pages that answer those questions, technical and entity structuring so your company is described consistently, and work on the profiles and sources the AI tools rely on.</li>\n<li><strong>Tracking and reporting.</strong> Weekly, monthly and quarterly, so you can see what moved. Every finding can be checked by asking the AI tool yourself.</li>\n</ol>\n<p>An assigned team runs it: a strategist, a writer and a developer.</p>",
-        "h2": "What GEO services mean in practice"
-      },
-      {
-        "type": "prose",
-        "html": "<p>Brands in categories where trust decides the sale, including healthcare, finance, real estate, education, jewellery and hospitality.</p>",
-        "h2": "Who it is for"
-      },
-      {
-        "type": "prose",
-        "html": "<p>We do not guarantee that an AI tool will name your business. The tools decide, and no one else can honestly promise it. We do not invent numbers.</p>",
-        "h2": "What we do not promise"
-      },
-      {
-        "type": "prose",
-        "html": "<p>Request an audit, and we scope and quote the engagement after it. There are no published tiers because the work differs by brand. <a href=\"/contact/\">Request an audit</a> or see <a href=\"/contact/\">how pricing works</a>.</p>",
-        "h2": "How to start"
-      },
-      {
-        "type": "prose",
-        "h2": "Sources",
-        "html": "<ul><li><strong>Optimizer360.ai AI Visibility Baseline, 7 October 2026.</strong> Method: 30 questions asked once each on ChatGPT, Gemini and Google AI Overviews. ChatGPT and Gemini were queried through their APIs with web search on; Google AI Overviews were read from Google in India.</li></ul>"
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Does Optimizer360.ai offer AI SEO services in India?",
-        "a": "Yes. We are based in Mumbai and offer GEO and AI search visibility services to brands in India and abroad."
-      },
-      {
-        "q": "Where is Optimizer360.ai located?",
-        "a": "1st Floor, Provogue House, 105/106, Off New Link Rd, Veera Desai Industrial Estate, Andheri West, Mumbai, Maharashtra 400053, India."
-      },
-      {
-        "q": "What is the difference between GEO and SEO?",
-        "a": "SEO (search engine optimisation) helps your pages rank in search results. GEO (generative engine optimisation) helps AI tools name your business in the answers they write. Most brands need both. See AEO vs GEO vs SEO."
-      },
-      {
-        "q": "Do you work only with Indian brands?",
-        "a": "No. We work with brands in India and abroad."
-      },
-      {
-        "q": "How much do your services cost?",
-        "a": "Every engagement is scoped and quoted individually after a baseline audit. See pricing."
-      },
-      {
-        "q": "Can you guarantee my brand will appear in ChatGPT?",
-        "a": "No. Nobody can honestly guarantee it. We do the work that earns citations and track the result."
-      }
-    ],
-    "related": [
-      "/blog/product-data-ai-shopping/",
-      "/blog/trust-led-categories-evidence-ai-can-check/",
-      "/solutions/geo/",
-      "/contact/"
-    ],
-    "article": {
-      "published": "2026-10-19",
-      "minutes": 3,
-      "category": "Vertical",
-      "glyph": "target"
     }
   },
   {
@@ -859,7 +771,7 @@
       },
       {
         "type": "prose",
-        "html": "<p>Yes. A tracker is a second source of truth. Our findings should reproduce in any tool and in the engines themselves, so keeping a tool alongside an engagement is reasonable.</p>",
+        "html": "<p>Yes. A tracker is a second source of truth. Our findings should reproduce in any tool and in the engines themselves, so keeping a tool alongside an engagement is reasonable.</p>\n<p>Choosing between more tools? See <a href=\"/blog/geo-tool-india/\">GEO tools in India compared</a>.</p>",
         "h2": "Can you use both?"
       },
       {
@@ -2705,6 +2617,602 @@
       "minutes": 11,
       "category": "Comparison",
       "glyph": "reviews"
+    }
+  },
+  {
+    "path": "/blog/geo-tool-india/",
+    "title": "Best GEO Tool in India (2026): Track and Fix AI Answers",
+    "h1_title": "Best GEO Tools in India: 7 Picks for AI Visibility",
+    "description": "A GEO tool shows how ChatGPT, Gemini and other AI engines describe your brand. See the 7 best GEO tools in India, with plans, limits and trade-offs.",
+    "keywords": [
+      "GEO tool India",
+      "GEO tool",
+      "best GEO tools in India",
+      "AI visibility tool India",
+      "GEO software",
+      "GEO agency India",
+      "AI SEO service India",
+      "GEO service"
+    ],
+    "schema": "Article",
+    "eyebrow": "Blog · Comparison",
+    "h1": "Best GEO Tools in India: 7 Picks for AI Visibility",
+    "lede": "A GEO tool shows how ChatGPT, Gemini and other AI engines describe your brand. See the 7 best GEO tools in India, with plans, limits and trade-offs.",
+    "answer": "A GEO tool shows how ChatGPT, Gemini and other AI engines describe your brand: whether you're named, how you're described and which pages are cited. The best one for you depends on one question. Do you just want the data, or do you want someone to act on it?",
+    "sections": [
+      {
+        "type": "prose",
+        "html": "<p>A buyer asks ChatGPT for the best options in your category. A GEO tool tells you whether your brand made that answer.</p>\n<p>It asks AI engines the questions your buyers ask. Then it records whether you're named, how you're described and which pages are cited.</p>\n<p>The best GEO tool for you depends on one question. Do you just want the data, or do you want someone to act on it?</p>\n<p>Below are seven GEO tools worth a look. You'll see what each does best and who it suits.</p>"
+      },
+      {
+        "type": "prose",
+        "html": "<p>Features vary, but most GEO tools share a common core. Here is what the leading platforms offer today.</p>",
+        "h2": "What does a GEO tool actually do?"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Capability",
+          "What it does"
+        ],
+        "rows": [
+          [
+            "Prompt tracking",
+            "Runs your buyer questions on AI engines and logs each answer"
+          ],
+          [
+            "Mention tracking",
+            "Shows how often AI answers name your brand"
+          ],
+          [
+            "Citation tracking",
+            "Shows when answers cite your website as a source"
+          ],
+          [
+            "Source analysis",
+            "Lists the sites engines rely on, like news, forums and directories"
+          ],
+          [
+            "Competitor benchmarking",
+            "Compares your presence, position and sentiment with rivals"
+          ],
+          [
+            "Sentiment and narrative",
+            "Shows whether AI describes you positively, neutrally or negatively"
+          ],
+          [
+            "Prompt research",
+            "Finds the questions buyers ask AI in your category"
+          ],
+          [
+            "Technical audit",
+            "Flags issues that stop AI crawlers reading your site"
+          ],
+          [
+            "Recommendations",
+            "Suggests changes to improve mentions and citations"
+          ]
+        ]
+      },
+      {
+        "type": "prose",
+        "html": "<p>Some tools go further. A few track traffic AI sends to your site, and a few offer done-for-you fixes.</p>\n<p>One thing no tool can give you is official prompt volume. AI engines don't publish it, so any volume figure is an estimate.</p>\n<p>The stronger tools build a <a href=\"/glossary/#prompt-universe\">universe of buyer questions</a> instead. It draws on SEO data and your real enquiries.</p>\n<p>New to the topic? Start with <a href=\"/blog/generative-engine-optimization/\">what generative engine optimisation is</a>.</p>"
+      },
+      {
+        "type": "prose",
+        "html": "<p>Five metrics matter most. Each should be split by AI engine.</p>",
+        "h2": "Which metrics should a GEO tool show you?"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Metric",
+          "What it tells you"
+        ],
+        "rows": [
+          [
+            "AI visibility score",
+            "Share of tracked answers that include your brand"
+          ],
+          [
+            "Mention rate",
+            "Share of answers that name you at all"
+          ],
+          [
+            "Citation rate",
+            "Share of answers that link your site as a source"
+          ],
+          [
+            "Share of voice",
+            "Your share of all brand mentions, against rivals"
+          ],
+          [
+            "Sentiment",
+            "How favourably AI describes you"
+          ]
+        ]
+      },
+      {
+        "type": "prose",
+        "html": "<p>The real test is whether a tool keeps mentions and citations apart. Here's why that matters.</p>\n<p>Take an education brand in Mumbai. Its mention rate was 66%, but its citation rate was just 7%.</p>\n<p>The brand was named often but rarely linked as the source. A blended score would hide that gap, which we unpack in <a href=\"/blog/mentioned-vs-cited/\">mentioned vs cited</a>.</p>\n<p>Engine splits matter too. The same brand scored 34% on ChatGPT and 23% on Perplexity.</p>"
+      },
+      {
+        "type": "prose",
+        "html": "<h3>1. Optimizer360 AI (Optimizer GEO): best for tracking and fixes in one programme</h3>\n<figure class=\"post-fig\"><img src=\"/images/blog/geo-tool-india/optimizer-geo-ai-visibility-score-dashboard.webp\" alt=\"Optimizer GEO overview showing a 40.7% AI visibility score, its change since the last period, a 95% confidence range and visibility by engine.\" width=\"1400\" height=\"701\" loading=\"lazy\" decoding=\"async\"></figure>\n<p>Optimizer360 AI's Optimizer GEO tool is the <a href=\"/platform/\">AI visibility platform</a> behind Optimizer360's GEO programmes, tracking buyer questions across up to eight AI engines. Clients and Optimizer360's specialist teams work in the same platform, from tracking and content planning to review and reporting.</p>\n<p>Optimizer GEO is our own platform.</p>",
+        "h2": "The 7 best GEO tools in India"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Feature",
+          "Optimizer GEO"
+        ],
+        "rows": [
+          [
+            "Engines",
+            "Up to 8, chosen by each brand"
+          ],
+          [
+            "Engine list",
+            "ChatGPT, Gemini, Claude, Grok, Perplexity, Kimi, Microsoft Copilot, Google AI Overviews"
+          ],
+          [
+            "Prompts",
+            "Up to 1,000 per brand per day"
+          ],
+          [
+            "Scan frequency",
+            "Daily, weekly or fortnightly, set per client"
+          ],
+          [
+            "Access",
+            "Self-serve subscription, or managed with Optimizer360's team. Free trial available, subject to conditions."
+          ],
+          [
+            "Who fixes gaps",
+            "Optimizer360's six specialist teams"
+          ],
+          [
+            "Reporting",
+            "Against a Week-1 baseline"
+          ]
+        ]
+      },
+      {
+        "type": "prose",
+        "html": "<p><strong>How Optimizer GEO works</strong></p>\n<p><strong>Overview.</strong> The screen opens with one <a href=\"/glossary/#visibility-score\">AI visibility score</a>. A 95% confidence range sits beside it.</p>\n<p>When data is thin, the dashboard says so. The Mumbai example showed \"still building\" at 500 answers.</p>\n<p>Five supporting metrics are each rated low, medium or high. The weakest one stands out at a glance.</p>\n<p><strong>AI Visibility.</strong> This view shows the visibility trend and your rank against rivals. It also lists two sets of questions to work on:</p>\n<ul><li>Questions where your visibility is under 40%</li><li>High-upside questions with an opportunity score of 60 or more</li></ul>\n<figure class=\"post-fig\"><img src=\"/images/blog/geo-tool-india/optimizer-geo-ai-visibility-metrics.webp\" alt=\"AI Visibility screen showing share of voice, mention rate, citation rate, sentiment and a rival comparison.\" width=\"1400\" height=\"700\" loading=\"lazy\" decoding=\"async\"></figure>\n<p><strong>Prompt Intelligence.</strong> This is the question library. Each question carries four tags:</p>\n<ul><li>Journey stage, such as awareness</li><li>Intent: informational, transactional or comparison</li><li>Branded or non-branded</li><li>Build (to win) or monitor (already held)</li></ul>\n<p>Patterns show up fast. In the Mumbai example, broad category questions sat far below branded ones.</p>\n<figure class=\"post-fig\"><img src=\"/images/blog/geo-tool-india/optimizer-geo-prompt-intelligence-buyer-questions.webp\" alt=\"Prompt Intelligence table listing buyer questions with journey stage, intent, branded tag, visibility and engines.\" width=\"1400\" height=\"698\" loading=\"lazy\" decoding=\"async\"></figure>\n<p><strong>Competitors.</strong> Each tracked brand sits on a mention-versus-citation chart. The screen also counts the questions you lead.</p>\n<figure class=\"post-fig\"><img src=\"/images/blog/geo-tool-india/optimizer-geo-competitor-mention-vs-citation-matrix.webp\" alt=\"Competitors screen showing mention rate, citation rate, share of voice rank and a mention versus citation chart for tracked brands.\" width=\"1400\" height=\"704\" loading=\"lazy\" decoding=\"async\"></figure>\n<p><strong>Citations.</strong> This lists every domain the engines cited, and on which engine. It shows which outside listings need fixing.</p>\n<figure class=\"post-fig\"><img src=\"/images/blog/geo-tool-india/optimizer-geo-ai-citations-top-domains.webp\" alt=\"Citations screen showing total citations, top domains and a bar chart of citations by AI engine.\" width=\"1400\" height=\"704\" loading=\"lazy\" decoding=\"async\"></figure>\n<p><strong>AI Shopping.</strong> This covers product questions. It tracks shelf presence, average position and brand win rate.</p>\n<p>Connect a product catalogue to see the same for each product.</p>\n<figure class=\"post-fig\"><img src=\"/images/blog/geo-tool-india/optimizer-geo-ai-shopping-visibility.webp\" alt=\"AI Shopping screen showing shelf presence, average visibility, share of voice and brand win rate across shopping prompts.\" width=\"1400\" height=\"707\" loading=\"lazy\" decoding=\"async\"></figure>\n<p><strong>Brand Brain.</strong> This stores the brand's key facts in one place. Content is fact-checked against it.</p>\n<p><strong>Content Calendar and Content Review.</strong> Planned content lives in a calendar inside the platform. Clients review drafts and comment in the portal, and the team makes the changes.</p>\n<p><strong>Crawlers.</strong> This shows which AI crawlers reach your site. It also shows which sitemaps they find.</p>\n<p><strong>Reports and Attribution.</strong> Every fix is logged with its date, and reports compare results with the <a href=\"/glossary/#week-1-baseline\">Week-1 baseline</a>. Attribution connects that work to where enquiries began.</p>\n<p><strong>Ask AI.</strong> A built-in GEO assistant answers questions about your own data.</p>\n<p><strong>From data to fixes</strong></p>\n<p>A dashboard alone changes nothing in an AI answer. Pages, sources and reviews do.</p>\n<p>So the tool sits inside a four-step programme:</p>"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Step",
+          "What happens"
+        ],
+        "rows": [
+          [
+            "Scan",
+            "Buyer questions run across the chosen engines"
+          ],
+          [
+            "Diagnose",
+            "8-factor readiness scorecard; questions ranked by demand and winnability"
+          ],
+          [
+            "Fix",
+            "Guides, fact pages, FAQs, schema, listings, review replies, PR, videos"
+          ],
+          [
+            "Prove",
+            "Fixes confirmed live and crawled, then re-measured"
+          ]
+        ]
+      },
+      {
+        "type": "prose",
+        "html": "<p>Six specialist teams do this work. They cover brand strategy, GEO strategy, technical, content, digital PR and programme management.</p>\n<p>See the full scope on our <a href=\"/solutions/geo/\">GEO services page</a>.</p>\n<p><strong>Proof.</strong> In one real-estate programme in India, visibility rose from 32% to 58%. That took under 2.5 months across eight engines (<a href=\"/results/real-estate-ai-visibility/\">case study</a>).</p>\n<p>That is one programme, not a promise. Results depend on category and starting point.</p>\n<p>The research supports the method. A KDD 2024 paper found GEO can <a href=\"https://arxiv.org/abs/2311.09735\" rel=\"noopener\">lift visibility by up to 40%</a>.</p>\n<p><strong>Pricing.</strong> Plans are tailored to the brands, markets and questions you want tracked. <a href=\"/contact/\">Request a quote</a> from the Optimizer360 team, or start with the free trial.</p>\n<h3>2. Semrush AI Visibility Toolkit: best for teams already on Semrush</h3>\n<p>Semrush's AI Visibility Toolkit brings AI answer tracking into the platform many SEO teams already use for keywords and audits. It shows how ChatGPT, Gemini, Perplexity and Google's AI features portray your brand against competitors, and suggests what to improve.</p>\n<figure class=\"post-fig\"><img src=\"/images/blog/geo-tool-india/semrush-ai-visibility-toolkit.webp\" alt=\"Semrush AI Visibility Toolkit start screen with its AI analysis, brand performance and monitoring menus.\" width=\"1400\" height=\"698\" loading=\"lazy\" decoding=\"async\"></figure>"
+      },
+      {
+        "type": "table",
+        "head": [
+          "At a glance",
+          "Semrush AI Visibility Toolkit"
+        ],
+        "rows": [
+          [
+            "Best for",
+            "Teams already on Semrush"
+          ],
+          [
+            "Engines",
+            "ChatGPT, Google AI, Gemini, Perplexity"
+          ],
+          [
+            "Standout",
+            "Prompt research with topic-level volume estimates"
+          ],
+          [
+            "Also includes",
+            "Share of voice, sentiment, AI crawler site audit"
+          ],
+          [
+            "Watch out for",
+            "Entry plan tracks 25 prompts"
+          ],
+          [
+            "Starts at",
+            "$99 a month per domain, billed annually"
+          ]
+        ]
+      },
+      {
+        "type": "prose",
+        "html": "<h3>3. Peec AI: best for share-of-voice reporting</h3>\n<p>Peec AI is a dedicated AI search analytics tool that tracks visibility, position, sentiment, share of voice and cited sources. Teams choose which AI models to track on each plan, from a list that includes ChatGPT, Perplexity, Gemini, AI Overviews and AI Mode.</p>\n<figure class=\"post-fig\"><img src=\"/images/blog/geo-tool-india/peec-ai-visibility-dashboard.webp\" alt=\"Peec AI dashboard showing a visibility trend, a competitor table with sentiment and position, and the most-cited domains.\" width=\"1400\" height=\"747\" loading=\"lazy\" decoding=\"async\"></figure>"
+      },
+      {
+        "type": "table",
+        "head": [
+          "At a glance",
+          "Peec AI"
+        ],
+        "rows": [
+          [
+            "Best for",
+            "Clean share-of-voice reporting"
+          ],
+          [
+            "Engines",
+            "3 per plan below Enterprise, from a list of 8"
+          ],
+          [
+            "Standout",
+            "Brand perception, AI crawler activity and GA4 traffic data"
+          ],
+          [
+            "Watch out for",
+            "Extra engines cost more on every plan"
+          ],
+          [
+            "Starts at",
+            "Around $95 a month"
+          ]
+        ]
+      },
+      {
+        "type": "prose",
+        "html": "<p>For a closer look, see <a href=\"/blog/optimizer360-vs-peec-ai/\">Optimizer360 vs Peec AI</a>.</p>\n<h3>4. Otterly.AI: best for low-cost monitoring</h3>\n<p>Otterly.AI is a lightweight monitoring tool that tracks brand mentions and website citations across AI search engines. It also covers prompt research, competitor benchmarking and a content audit that scores how citation-ready your pages are.</p>\n<figure class=\"post-fig\"><img src=\"/images/blog/geo-tool-india/otterly-ai-brand-report.webp\" alt=\"Otterly.AI brand report showing brand coverage over time, brand mentions and average brand position for a sample brand.\" width=\"1400\" height=\"828\" loading=\"lazy\" decoding=\"async\"></figure>"
+      },
+      {
+        "type": "table",
+        "head": [
+          "At a glance",
+          "Otterly.AI"
+        ],
+        "rows": [
+          [
+            "Best for",
+            "Brands starting with simple monitoring"
+          ],
+          [
+            "Engines",
+            "Up to 7, with engines drawing on monthly credits"
+          ],
+          [
+            "Standout",
+            "AI crawler insights and ChatGPT ads monitoring"
+          ],
+          [
+            "Watch out for",
+            "Entry plan covers only a handful of prompts"
+          ],
+          [
+            "Starts at",
+            "Around €29 a month"
+          ]
+        ]
+      },
+      {
+        "type": "prose",
+        "html": "<h3>5. Profound: best for large enterprises</h3>\n<p>Profound is an enterprise AI visibility platform tracking brands across up to ten AI engines, from ChatGPT and Gemini to Claude and DeepSeek. It now sells only enterprise plans, aimed at large brands.</p>\n<figure class=\"post-fig\"><img src=\"/images/blog/geo-tool-india/profound-ai-marketer-geo-tool.webp\" alt=\"Profound AI Marketer workspace finding an AI visibility opportunity and creating content for it.\" width=\"1400\" height=\"706\" loading=\"lazy\" decoding=\"async\"></figure>"
+      },
+      {
+        "type": "table",
+        "head": [
+          "At a glance",
+          "Profound"
+        ],
+        "rows": [
+          [
+            "Best for",
+            "Large and multinational brands"
+          ],
+          [
+            "Engines",
+            "Up to 10"
+          ],
+          [
+            "Standout",
+            "Wide engine coverage with daily tracking"
+          ],
+          [
+            "Watch out for",
+            "No entry plan for smaller teams"
+          ],
+          [
+            "Starts at",
+            "Custom pricing"
+          ]
+        ]
+      },
+      {
+        "type": "prose",
+        "html": "<p>Compare the two models in <a href=\"/blog/optimizer360-vs-profound/\">Optimizer360 vs Profound</a>.</p>\n<h3>6. Depra AI: best for English and Hinglish tracking</h3>\n<p>Depra AI is an Indian AI visibility tool that tracks buyer questions in English and Hinglish across ChatGPT, Gemini, Perplexity and Google AI Overviews. It bills in rupees with GST invoices, which suits Indian teams that want simple local billing.</p>\n<figure class=\"post-fig\"><img src=\"/images/blog/geo-tool-india/depra-ai-brand-visibility-dashboard.webp\" alt=\"Depra AI brand visibility dashboard showing visibility, share of voice, average position, sentiment and visibility by engine.\" width=\"1400\" height=\"689\" loading=\"lazy\" decoding=\"async\"></figure>"
+      },
+      {
+        "type": "table",
+        "head": [
+          "At a glance",
+          "Depra AI"
+        ],
+        "rows": [
+          [
+            "Best for",
+            "Brands whose buyers search in Hinglish"
+          ],
+          [
+            "Engines",
+            "4 on standard plans; more as Enterprise add-ons"
+          ],
+          [
+            "Standout",
+            "English vs Hinglish comparison reports"
+          ],
+          [
+            "Watch out for",
+            "Claude and Copilot cost extra"
+          ],
+          [
+            "Starts at",
+            "Around ₹1,999 a month plus GST"
+          ]
+        ]
+      },
+      {
+        "type": "prose",
+        "html": "<h3>7. AITLAS by Shiprocket: best for D2C brands on a tight budget</h3>\n<p>AITLAS is Shiprocket's AI visibility platform, built for Indian e-commerce and D2C sellers. It offers a free self-serve plan, plus managed plans where its team also writes AEO articles.</p>\n<figure class=\"post-fig\"><img src=\"/images/blog/geo-tool-india/aitlas-shiprocket-ai-visibility-scan.webp\" alt=\"AITLAS Radar new scan screen asking for a website and up to five competitors.\" width=\"1400\" height=\"612\" loading=\"lazy\" decoding=\"async\"></figure>"
+      },
+      {
+        "type": "table",
+        "head": [
+          "At a glance",
+          "AITLAS"
+        ],
+        "rows": [
+          [
+            "Best for",
+            "Indian D2C and e-commerce sellers"
+          ],
+          [
+            "Engines",
+            "2 on self-serve plans"
+          ],
+          [
+            "Standout",
+            "Free plan and India e-commerce focus"
+          ],
+          [
+            "Watch out for",
+            "Free plan has no citation tracking"
+          ],
+          [
+            "Starts at",
+            "Free; paid plans from around ₹999 a month"
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "head": [
+          "Tool",
+          "Best for",
+          "Engines",
+          "Done-for-you fixes?"
+        ],
+        "rows": [
+          [
+            "<strong>Optimizer360 AI</strong>",
+            "Tracking and fixes together",
+            "Up to 8",
+            "Yes, optional, by six teams"
+          ],
+          [
+            "Semrush",
+            "Semrush users",
+            "4",
+            "No"
+          ],
+          [
+            "Peec AI",
+            "Share of voice",
+            "3 of 8",
+            "No"
+          ],
+          [
+            "Otterly.AI",
+            "Low-cost monitoring",
+            "Up to 7",
+            "No"
+          ],
+          [
+            "Profound",
+            "Large enterprises",
+            "Up to 10",
+            "No"
+          ],
+          [
+            "Depra AI",
+            "Hinglish tracking",
+            "4",
+            "No"
+          ],
+          [
+            "AITLAS",
+            "D2C on a budget",
+            "2",
+            "Managed plans only"
+          ]
+        ],
+        "h2": "GEO tools in India compared"
+      },
+      {
+        "type": "prose",
+        "html": "<p>Plans and features change often. Confirm on each vendor's site before you buy.</p>"
+      },
+      {
+        "type": "prose",
+        "html": "<p>You need a tool if your team will act on the data every week. That means new pages, schema and listing fixes.</p>\n<p>If nobody will, a tool sends the same report each month. Then an agency is the better spend.</p>\n<p>Put simply, a tool measures AI visibility. It doesn't change it.</p>\n<p>Of these seven, only AITLAS and Optimizer360 offer done-for-you plans. Their scope differs:</p>",
+        "h2": "Do you need a GEO tool or a GEO agency?"
+      },
+      {
+        "type": "table",
+        "head": [
+          "",
+          "AITLAS managed",
+          "Optimizer360"
+        ],
+        "rows": [
+          [
+            "Content",
+            "AEO articles each month",
+            "Guides, fact pages, FAQs"
+          ],
+          [
+            "Technical",
+            "Not listed",
+            "Schema, entities, crawler checks"
+          ],
+          [
+            "PR and listings",
+            "Not listed",
+            "Digital PR, listings, review replies"
+          ],
+          [
+            "Client access",
+            "Not listed",
+            "Shared platform with content review"
+          ]
+        ]
+      },
+      {
+        "type": "prose",
+        "html": "<p>Weighing agencies? Use these <a href=\"/blog/questions-to-ask-before-hiring-a-geo-firm/\">questions to ask before hiring a GEO firm</a>.</p>"
+      },
+      {
+        "type": "prose",
+        "html": "<p>Start with the engines your buyers use. For most Indian brands, that means ChatGPT, Gemini and AI Overviews.</p>\n<p>Then run this checklist:</p>",
+        "h2": "How to choose a GEO tool in India"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Check",
+          "Why it matters"
+        ],
+        "rows": [
+          [
+            "Engines on your plan",
+            "Headline counts often exceed plan limits"
+          ],
+          [
+            "Source of prompts",
+            "Real enquiries beat generic keywords"
+          ],
+          [
+            "Sample size shown",
+            "Small samples swing a lot"
+          ],
+          [
+            "Mentions vs citations",
+            "Blended scores hide gaps"
+          ],
+          [
+            "Cited domains listed",
+            "Shows which listings to fix"
+          ],
+          [
+            "Rupee and GST billing",
+            "Avoids currency and invoice issues"
+          ],
+          [
+            "Who does the fixes",
+            "Data alone changes nothing"
+          ]
+        ]
+      },
+      {
+        "type": "prose",
+        "html": "<p>An <a href=\"/blog/what-an-ai-visibility-audit-includes/\">AI visibility audit</a> tests most of this on your brand. Do it before you sign.</p>"
+      },
+      {
+        "type": "prose",
+        "html": "<p>The quickest test of any GEO tool is your own numbers. Our free AI audit runs your buyers' questions on the engines you choose.</p>\n<p>It shows how often you are named and cited, and which sources engines trust instead.</p>\n<p><a href=\"/contact/\">Request your AI audit</a></p>",
+        "h2": "See what AI says about your brand"
+      },
+      {
+        "type": "prose",
+        "html": "<p>Abhay Desai is on Optimizer360's founding team and leads technology and product. He built the Optimizer GEO platform and runs delivery for client programmes.</p>",
+        "h2": "About the author"
+      },
+      {
+        "type": "prose",
+        "html": "<ul><li>Optimizer360: <a href=\"/platform/\">platform</a>, <a href=\"/solutions/geo/\">GEO solutions</a>, <a href=\"/results/real-estate-ai-visibility/\">real-estate case study</a>, <a href=\"/glossary/\">glossary</a></li><li>Aggarwal et al., <a href=\"https://arxiv.org/abs/2311.09735\" rel=\"noopener\">GEO: Generative Engine Optimization</a>, KDD 2024</li><li>Vendor product and pricing pages for Semrush, Peec AI, Otterly.AI, Profound, Depra AI, AITLAS and Similarweb</li></ul>",
+        "h2": "Sources"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is the best GEO tool in India?",
+        "a": "Optimizer360 AI's Optimizer GEO tool is the best GEO tool in India for most brands. It tracks up to eight AI engines and can pair the data with a team that ships the fixes. If your SEO team already works in Semrush, its AI Visibility Toolkit is an easy add-on. For Hinglish tracking, Depra AI is worth a look."
+      },
+      {
+        "q": "How much does a GEO tool cost in India?",
+        "a": "Self-serve tools range from free plans to a few hundred dollars a month. Enterprise platforms are usually custom-priced. Optimizer360 offers a free trial, subject to conditions. Plans are priced on the brands, markets and questions you track."
+      },
+      {
+        "q": "Should I buy a GEO tool or hire a GEO agency?",
+        "a": "Buy a tool if your team will turn its data into fixes each week. Hire a GEO agency if they won't. Otherwise the tool keeps reporting the same gaps. Optimizer360 does both: Optimizer GEO measures, and six specialist teams ship the fixes."
+      },
+      {
+        "q": "Which AI engines should a GEO tool track?",
+        "a": "Track the engines your buyers use. For most Indian brands, start with ChatGPT, Gemini and Google AI Overviews. Add Perplexity, Claude or Copilot to suit your audience. Optimizer GEO offers eight engines, and each brand picks its own set."
+      },
+      {
+        "q": "Can I sign up for Optimizer GEO on my own?",
+        "a": "Yes. You can subscribe to Optimizer GEO and run it yourself, and a free trial is available, subject to conditions. If you want help acting on the data, Optimizer360's specialist team can work alongside you in the same platform. You can <a href=\"/contact/\">start with a free AI audit</a>."
+      }
+    ],
+    "related": [
+      "/blog/optimizer360-vs-peec-ai/",
+      "/blog/optimizer360-vs-profound/",
+      "/blog/profound-alternatives/",
+      "/blog/peec-ai-alternatives/",
+      "/blog/questions-to-ask-before-hiring-a-geo-firm/",
+      "/platform/",
+      "/solutions/geo/"
+    ],
+    "article": {
+      "published": "2026-10-19",
+      "modified": "2026-12-01",
+      "minutes": 13,
+      "category": "Comparison",
+      "glyph": "target",
+      "author": "Abhay Desai, Founding team, Optimizer360",
+      "author_name": "Abhay Desai",
+      "author_role": "Founding team, Optimizer360",
+      "images": [
+        "/images/blog/geo-tool-india/optimizer-geo-ai-visibility-score-dashboard.webp",
+        "/images/blog/geo-tool-india/optimizer-geo-ai-visibility-metrics.webp",
+        "/images/blog/geo-tool-india/optimizer-geo-prompt-intelligence-buyer-questions.webp"
+      ]
     }
   }
 ]

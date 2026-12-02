@@ -4,7 +4,6 @@
 |---|---|---|---|
 | /blog/ | GEO blog: AI search, explained | GEO blog | generative engine optimisation guide, AI search blog, AI visibility, GEO vs SEO, how to get mentioned in ChatGPT |
 | /blog/generative-engine-optimization/ | What is GEO (generative engine optimisation)? A plain guide | generative engine optimization | geo explainer, generative engine optimisation, GEO, AI search, AI visibility |
-| /blog/geo-tool-india/ | AI SEO and GEO services in India | Mumbai | geo tool india | vertical, generative engine optimisation, GEO, AI search, AI visibility |
 | /blog/geo-vs-seo-vs-aeo/ | AEO vs GEO vs SEO: what is the difference? | geo vs seo vs aeo | comparison, generative engine optimisation, GEO, AI search, AI visibility |
 | /blog/how-ai-engines-choose-brands-to-cite/ | How AI engines choose which brands to cite | how ai engines choose brands to cite | engine guide, generative engine optimisation, GEO, AI search, AI visibility |
 | /blog/how-to-do-seo-for-chatgpt/ | How to do SEO for ChatGPT: what actually helps | how to do seo for chatgpt | engine guide, generative engine optimisation, GEO, AI search, AI visibility |
@@ -23,6 +22,7 @@
 | /blog/mentioned-vs-cited/ | Mentioned vs Cited in AI Answers | mentioned vs cited | AI mention vs citation, ghost citation, AI citations, brand mentions in AI answers, generative engine optimisation |
 | /blog/profound-vs-peec-ai-enterprise/ | Profound vs Peec AI (2026): Enterprise Comparison | profound vs peec ai | peec ai vs profound pricing, profound vs peec ai for enterprise, profound pricing 2026, peec ai pricing, profound soc 2 sso |
 | /blog/optimizer360-vs-peec-ai/ | Peec AI vs Optimizer360 AI: Which Is Better in 2026? | Peec AI vs Optimizer360 AI | Optimizer360 AI vs Peec AI, Peec AI vs done-for-you GEO, managed GEO service, self-serve GEO tool, Peec AI pricing 2026 |
+| /blog/geo-tool-india/ | Best GEO Tool in India (2026): Track and Fix AI Answers | GEO tool India | GEO tool, best GEO tools in India, AI visibility tool India, GEO software, GEO agency India |
 | /results/ | GEO results: AI visibility measured from week one | GEO results | AI visibility case study, generative engine optimisation results, AI search visibility India, GEO case study real estate, investor relations AI answers |
 | /results/real-estate-ai-visibility/ | Real estate GEO case study: 32% to 58% in AI answers | real estate GEO case study | AI visibility real estate India, residential developer AI search, visibility score, real estate developer ChatGPT, GEO for real estate |
 | /results/investor-relations-narrative/ | Investor relations GEO case study: the narrative | investor relations GEO case study | AI answers investor relations, listed company AI visibility, investor relations ChatGPT, SEBI compliant GEO, AI narrative listed company India |
