@@ -20,6 +20,10 @@ CONTENT = Path(__file__).resolve().parent / "content"
 SITE = "https://optimizer360.ai"
 BRAND = "Optimizer360"
 TODAY = "2026-11-10"
+def last_modified(p):
+    a = p.get("article", {})
+    return a.get("modified") or a.get("published") or TODAY
+
 EMAIL = "abhay@optimizer360.ai"
 ORG = f"{SITE}/#org"
 esc = lambda s: html.escape(s or "", quote=True)
@@ -275,7 +279,7 @@ def schema(p, pages, trail):
         {"@type": "WebSite", "@id": SITE + "/#site", "url": SITE + "/", "name": BRAND, "publisher": {"@id": ORG}},
         {"@type": "BreadcrumbList", "@id": url + "#crumbs", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": SITE + h} for i, (h, n) in enumerate(trail)]},
     ]
-    webpage = {"@type": page_type, "@id": url + "#page", "url": url, "name": p["title"], "description": p["description"], "isPartOf": {"@id": SITE + "/#site"}, "breadcrumb": {"@id": url + "#crumbs"}, "inLanguage": "en", "dateModified": TODAY}
+    webpage = {"@type": page_type, "@id": url + "#page", "url": url, "name": p["title"], "description": p["description"], "isPartOf": {"@id": SITE + "/#site"}, "breadcrumb": {"@id": url + "#crumbs"}, "inLanguage": "en", "dateModified": last_modified(p)}
     if p.get("answer"):
         webpage["abstract"] = strip(p["answer"])
     g.append(webpage)
@@ -366,7 +370,12 @@ def render(p, pages):
         a = p.get("article", {})
         d = a.get("published", TODAY)
         nice = re.sub(r"(\d{4})-(\d{2})-(\d{2})", lambda m: f"{int(m.group(3))} {['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][int(m.group(2)) - 1]} {m.group(1)}", d)
-        meta = f'<p class="pg-meta"><time datetime="{d}">{nice}</time><span>{a.get("minutes", 5)} min read</span><span>By {esc(a.get("author") or "the Optimizer360 team")}</span></p>'
+        md = a.get("modified")
+        upd = ""
+        if md and md != d:
+            nm = re.sub(r"(\d{4})-(\d{2})-(\d{2})", lambda m: f"{int(m.group(3))} {['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][int(m.group(2)) - 1]} {m.group(1)}", md)
+            upd = f'<span>Updated <time datetime="{md}">{nm}</time></span>'
+        meta = f'<p class="pg-meta"><time datetime="{d}">{nice}</time>{upd}<span>{a.get("minutes", 5)} min read</span><span>By {esc(a.get("author") or "the Optimizer360 team")}</span></p>'
     answer = f'<div class="pg-answer"><span>The short answer</span><p>{p["answer"]}</p></div>' if p.get("answer") else ""
     d = DIRECTION.get(p["path"], {})
     viz = ""
@@ -470,7 +479,8 @@ def page_404():
 def sitemap(pages):
     pri = lambda path: "1.0" if path == "/" else "0.9" if path in ("/solutions/geo/", "/solutions/", "/platform/", "/contact/") else "0.8" if path.count("/") == 3 and path.startswith("/solutions/") else "0.7"
     urls = [("/", "weekly")] + [(k, "monthly" if k not in ("/blog/",) else "weekly") for k in pages]
-    rows = "\n".join(f"  <url><loc>{SITE}{u}</loc><lastmod>{TODAY}</lastmod><changefreq>{c}</changefreq><priority>{pri(u)}</priority></url>" for u, c in urls)
+    lastmod = {k: last_modified(v) for k, v in pages.items() if isinstance(v, dict)}
+    rows = "\n".join(f"  <url><loc>{SITE}{u}</loc><lastmod>{lastmod.get(u, TODAY)}</lastmod><changefreq>{c}</changefreq><priority>{pri(u)}</priority></url>" for u, c in urls)
     return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{rows}\n</urlset>\n'
 
 
