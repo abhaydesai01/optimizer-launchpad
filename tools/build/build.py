@@ -250,7 +250,7 @@ def post_card(k, featured=False):
             f'<div class="bc__art bc__art--{g}" data-glyph="{g}"></div>'
             f'<div class="bc__body"><p class="bc__meta"><span class="bc__cat">{esc(cat)}</span><span>{a.get("minutes", 5)} min read</span></p>'
             f'<h3>{strip(h1_of(k))}</h3><p class="bc__ex">{esc(k["description"])}</p>'
-            f'<p class="bc__foot"><time datetime="{a.get("published", TODAY)}">{nice_date(a.get("published", TODAY))}</time><span>Read the article <i aria-hidden="true">→</i></span></p></div></a></li>')
+            f'<p class="bc__foot"><time datetime="{a.get("modified") or a.get("published", TODAY)}">{"Updated " if a.get("modified") and a.get("modified") != a.get("published") else ""}{nice_date(a.get("modified") or a.get("published", TODAY))}</time><span>Read the article <i aria-hidden="true">→</i></span></p></div></a></li>')
 
 
 def crumbs_for(path, pages):
@@ -375,7 +375,7 @@ def render(p, pages):
         if md and md != d:
             nm = re.sub(r"(\d{4})-(\d{2})-(\d{2})", lambda m: f"{int(m.group(3))} {['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][int(m.group(2)) - 1]} {m.group(1)}", md)
             upd = f'<span>Updated <time datetime="{md}">{nm}</time></span>'
-        meta = f'<p class="pg-meta"><time datetime="{d}">{nice}</time>{upd}<span>{a.get("minutes", 5)} min read</span><span>By {esc(a.get("author") or "the Optimizer360 team")}</span></p>'
+        meta = f'<p class="pg-meta"><time datetime="{d}">{nice}</time><span>{a.get("minutes", 5)} min read</span><span>By {esc(a.get("author") or "the Optimizer360 team")}</span></p>'
     answer = f'<div class="pg-answer"><span>The short answer</span><p>{p["answer"]}</p></div>' if p.get("answer") else ""
     d = DIRECTION.get(p["path"], {})
     viz = ""
