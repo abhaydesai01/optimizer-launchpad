@@ -373,3 +373,6 @@ mark { background: rgba(var(--g), .16); color: var(--green); padding: 0 .2em; bo
 /* screenshots break out of the text column, up to 1240px wide */
 .post-fig { margin: 1.8em 0; width: min(1240px, calc(100vw - 2 * var(--edge))); position: relative; left: 50%; transform: translateX(-50%); }
 .post-fig img { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--glass-rim); box-shadow: 0 14px 40px -24px rgba(0, 0, 0, .35); }
+
+.is-post .prose blockquote{margin:1.6em 0;padding:.3em 0 .3em 1.2em;border-left:3px solid var(--green,#6FD89B);font-style:italic}
+.is-post .prose blockquote p{margin:0}

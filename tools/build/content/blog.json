@@ -26,7 +26,7 @@
       {
         "type": "prose",
         "h2": "Which guide should you read first?",
-        "html": "<ul>\n<li><a href=\"/blog/generative-engine-optimization/\">What is GEO (generative engine optimisation)? A plain guide</a>. GEO, or generative engine optimisation, is how a business gets named in AI answers from ChatGPT, Gemini and Google AI Overviews. What it is, what works, what it cannot do.</li>\n<li><a href=\"/blog/geo-vs-seo-vs-aeo/\">AEO vs GEO vs SEO: what is the difference?</a>. SEO ranks pages, AEO makes you the direct answer, GEO gets you named in AI answers. What AEO means, how the three differ, and what to do first.</li>\n<li><a href=\"/blog/is-seo-dead-now-with-ai/\">Is SEO dead now with AI? What the data says</a>. AI answers have changed how people click, but SEO is not dead. What Pew, Ahrefs, Seer Interactive and Google's own guidance show, and what to do about it.</li>\n<li><a href=\"/blog/mentioned-vs-cited/\">Mentioned vs Cited in AI Answers: The 4 States Your Brand Can Be In</a>. AI engines often name your brand without linking it, or link it without naming it. See the 4 states and how to fix each.</li>\n<li><a href=\"/blog/how-ai-engines-choose-brands-to-cite/\">How AI engines choose which brands to cite</a>. Generative engines cite brands they can retrieve, understand and trust. There is no paid slot. Here is the honest picture of how that choice is made.</li>\n<li><a href=\"/blog/how-to-get-cited-by-ai-engines/\">How to get cited by AI engines (without guarantees)</a>. A practical GEO process for earning AI citations: baseline prompts, answer-first pages, schema, crawl access, sources, and weekly verification. No guarantees.</li>\n<li><a href=\"/blog/how-to-do-seo-for-chatgpt/\">How to do SEO for ChatGPT: what actually helps</a>. How to get your business found in ChatGPT search: let OpenAI's search crawler in, be clear and consistent across the web, and check what ChatGPT says.</li>\n<li><a href=\"/blog/what-is-llm-seo/\">What is LLM SEO? A plain guide for brands</a>. LLM SEO means helping AI tools built on large language models find and describe your brand correctly. What it is, how it differs from SEO, and what to do.</li>\n<li><a href=\"/blog/what-an-ai-visibility-audit-includes/\">What an AI visibility audit includes</a>. An Optimizer360.ai audit runs your buyer prompts across five AI engines and records mentions, citations, gaps and what it would take to earn the answer. Confidential, verifiable, no fabricated data.</li>\n<li><a href=\"/blog/when-ai-gets-your-brand-wrong/\">When AI gets your brand wrong: how to find and fix inaccurate answers</a>. An AI answer can be confident and wrong. Here is where inaccurate brand descriptions come from, how to find them, and how to correct them at the source.</li>\n<li><a href=\"/blog/llms-txt-and-robots-txt-for-ai-crawlers/\">llms.txt and robots.txt for AI crawlers</a>. How to allow GPTBot, ClaudeBot, PerplexityBot and Google-Extended in robots.txt, and what an honest llms.txt should contain. No ranking promises.</li>\n<li><a href=\"/blog/questions-to-ask-before-hiring-a-geo-firm/\">Eight questions to ask before hiring a GEO firm</a>. GEO is new, and it is hard to tell a serious partner from a glossy pitch. Eight questions to ask any firm, including us, and what good answers sound like.</li>\n<li><a href=\"/blog/profound-vs-peec-ai-enterprise/\">Profound vs Peec AI: A Complete Comparison for Enterprise Teams (2026)</a>. Compare Profound vs Peec AI for enterprise: 2026 pricing, AI engines tracked, SOC 2 and SSO security, agents and reviews, plus which tool fits your team.</li>\n<li><a href=\"/blog/optimizer360-vs-peec-ai/\">Peec AI vs Optimizer360 AI: Which One Tracks and Fixes Your AI Visibility?</a>. Peec AI vs Optimizer360 AI: Peec AI tracks 3 AI engines on standard plans. Optimizer360 AI tracks 8, runs up to 1,000 prompts a day and ships the fixes.</li>\n<li><a href=\"/blog/optimizer360-vs-otterly-ai/\">Optimizer360 AI vs Otterly.AI: Which One Tracks and Fixes Your AI Visibility?</a>. Optimizer360 AI vs Otterly.AI: Compare AI visibility tracking, GEO expertise and implementation to see which platform goes beyond monitoring to deliver results.</li>\n<li><a href=\"/blog/is-optimizer360-right-for-your-brand/\">Is Optimizer360AI Right for Your Brand? A Fit Check from Awareness to Revenue</a>. Is Optimizer360AI right for your brand? See who it suits, which KPIs it moves from AI awareness to revenue, and when a cheaper tool is the better call.</li>\n<li><a href=\"/blog/best-geo-companies-india-enterprises/\">Best GEO Companies in India for Enterprises (2026): How We Compared Them</a>. Which GEO company should an Indian enterprise hire in 2026? We scored 7 firms on AI engines tracked, proof, compliance, contracts and price. See scores.</li>\n<li><a href=\"/blog/optimizer360-vs-profound/\">Optimizer360.ai vs Profound vs Peec AI: managed service or software?</a>. Profound and Peec AI are self-service AI visibility software. Optimizer360.ai is a managed GEO engagement. How they differ, what each costs, and when each fits.</li>\n<li><a href=\"/blog/profound-alternatives/\">Profound alternatives: options with public pricing</a>. Alternatives to Profound compared on published pricing, engines and enterprise features, and when a managed service is the better choice.</li>\n<li><a href=\"/blog/peec-ai-alternatives/\">Peec AI alternatives: compared by price and fit</a>. Alternatives to Peec AI compared on published prices, prompts and engines, with the cost per 1,000 AI answers and when a managed service fits better.</li>\n<li><a href=\"/blog/geo-tool-india/\">Best GEO Tools in India: 7 Picks for AI Visibility</a>. A GEO tool shows how ChatGPT, Gemini and other AI engines describe your brand. See the 7 best GEO tools in India, with plans, limits and trade-offs.</li>\n<li><a href=\"/blog/product-data-ai-shopping/\">Product data and AI shopping: what engines read</a>. When shoppers ask AI what to buy, the answer rests on your product data. Here’s what Google and OpenAI say merchants should share, plus a simple checklist.</li>\n<li><a href=\"/blog/trust-led-categories-evidence-ai-can-check/\">Trust-led brands and AI answers: evidence engines can check</a>. When a buyer asks AI whether a hospital, bank or school can be trusted, evidence decides the answer. Here is what Google says about trust, and a simple plan.</li>\n</ul>"
+        "html": "<ul>\n<li><a href=\"/blog/generative-engine-optimization/\">What is GEO (generative engine optimisation)? A plain guide</a>. GEO, or generative engine optimisation, is how a business gets named in AI answers from ChatGPT, Gemini and Google AI Overviews. What it is, what works, what it cannot do.</li>\n<li><a href=\"/blog/geo-vs-seo-vs-aeo/\">AEO vs GEO vs SEO: what is the difference?</a>. SEO ranks pages, AEO makes you the direct answer, GEO gets you named in AI answers. What AEO means, how the three differ, and what to do first.</li>\n<li><a href=\"/blog/is-seo-dead-now-with-ai/\">Is SEO dead now with AI? What the data says</a>. AI answers have changed how people click, but SEO is not dead. What Pew, Ahrefs, Seer Interactive and Google's own guidance show, and what to do about it.</li>\n<li><a href=\"/blog/mentioned-vs-cited/\">Mentioned vs Cited in AI Answers: The 4 States Your Brand Can Be In</a>. AI engines often name your brand without linking it, or link it without naming it. See the 4 states and how to fix each.</li>\n<li><a href=\"/blog/how-ai-engines-choose-brands-to-cite/\">How AI engines choose which brands to cite</a>. Generative engines cite brands they can retrieve, understand and trust. There is no paid slot. Here is the honest picture of how that choice is made.</li>\n<li><a href=\"/blog/how-to-get-cited-by-ai-engines/\">How to get cited by AI engines (without guarantees)</a>. A practical GEO process for earning AI citations: baseline prompts, answer-first pages, schema, crawl access, sources, and weekly verification. No guarantees.</li>\n<li><a href=\"/blog/how-to-do-seo-for-chatgpt/\">How to do SEO for ChatGPT: what actually helps</a>. How to get your business found in ChatGPT search: let OpenAI's search crawler in, be clear and consistent across the web, and check what ChatGPT says.</li>\n<li><a href=\"/blog/what-is-llm-seo/\">What is LLM SEO? A plain guide for brands</a>. LLM SEO means helping AI tools built on large language models find and describe your brand correctly. What it is, how it differs from SEO, and what to do.</li>\n<li><a href=\"/blog/what-an-ai-visibility-audit-includes/\">What an AI visibility audit includes</a>. An Optimizer360.ai audit runs your buyer prompts across five AI engines and records mentions, citations, gaps and what it would take to earn the answer. Confidential, verifiable, no fabricated data.</li>\n<li><a href=\"/blog/when-ai-gets-your-brand-wrong/\">When AI gets your brand wrong: how to find and fix inaccurate answers</a>. An AI answer can be confident and wrong. Here is where inaccurate brand descriptions come from, how to find them, and how to correct them at the source.</li>\n<li><a href=\"/blog/llms-txt-and-robots-txt-for-ai-crawlers/\">llms.txt and robots.txt for AI crawlers</a>. How to allow GPTBot, ClaudeBot, PerplexityBot and Google-Extended in robots.txt, and what an honest llms.txt should contain. No ranking promises.</li>\n<li><a href=\"/blog/questions-to-ask-before-hiring-a-geo-firm/\">Eight questions to ask before hiring a GEO firm</a>. GEO is new, and it is hard to tell a serious partner from a glossy pitch. Eight questions to ask any firm, including us, and what good answers sound like.</li>\n<li><a href=\"/blog/profound-vs-peec-ai-enterprise/\">Profound vs Peec AI: A Complete Comparison for Enterprise Teams (2026)</a>. Compare Profound vs Peec AI for enterprise: 2026 pricing, AI engines tracked, SOC 2 and SSO security, agents and reviews, plus which tool fits your team.</li>\n<li><a href=\"/blog/optimizer360-vs-peec-ai/\">Peec AI vs Optimizer360 AI: Which One Tracks and Fixes Your AI Visibility?</a>. Peec AI vs Optimizer360 AI: Peec AI tracks 3 AI engines on standard plans. Optimizer360 AI tracks 8, runs up to 1,000 prompts a day and ships the fixes.</li>\n<li><a href=\"/blog/optimizer360-vs-otterly-ai/\">Optimizer360 AI vs Otterly.AI: Which One Tracks and Fixes Your AI Visibility?</a>. Optimizer360 AI vs Otterly.AI: Compare AI visibility tracking, GEO expertise and implementation to see which platform goes beyond monitoring to deliver results.</li>\n<li><a href=\"/blog/is-optimizer360-right-for-your-brand/\">Is Optimizer360AI Right for Your Brand? A Fit Check from Awareness to Revenue</a>. Is Optimizer360AI right for your brand? See who it suits, which KPIs it moves from AI awareness to revenue, and when a cheaper tool is the better call.</li>\n<li><a href=\"/blog/best-geo-companies-india-enterprises/\">Best GEO Companies in India for Enterprises (2026): How We Compared Them</a>. Which GEO company should an Indian enterprise hire in 2026? We scored 7 firms on AI engines tracked, proof, compliance, contracts and price. See scores.</li>\n<li><a href=\"/blog/how-optimizer360-increases-ai-visibility/\">From Invisible to Cited: How Optimizer360 Increases a Brand's AI Visibility</a>. See how Optimizer360 helps increase brand AI visibility: our platform finds the gaps, six specialist teams fix them, and weekly data shows what moved.</li>\n<li><a href=\"/blog/optimizer360-vs-profound/\">Optimizer360.ai vs Profound vs Peec AI: managed service or software?</a>. Profound and Peec AI are self-service AI visibility software. Optimizer360.ai is a managed GEO engagement. How they differ, what each costs, and when each fits.</li>\n<li><a href=\"/blog/profound-alternatives/\">Profound alternatives: options with public pricing</a>. Alternatives to Profound compared on published pricing, engines and enterprise features, and when a managed service is the better choice.</li>\n<li><a href=\"/blog/peec-ai-alternatives/\">Peec AI alternatives: compared by price and fit</a>. Alternatives to Peec AI compared on published prices, prompts and engines, with the cost per 1,000 AI answers and when a managed service fits better.</li>\n<li><a href=\"/blog/geo-tool-india/\">Best GEO Tools in India: 7 Picks for AI Visibility</a>. A GEO tool shows how ChatGPT, Gemini and other AI engines describe your brand. See the 7 best GEO tools in India, with plans, limits and trade-offs.</li>\n<li><a href=\"/blog/product-data-ai-shopping/\">Product data and AI shopping: what engines read</a>. When shoppers ask AI what to buy, the answer rests on your product data. Here’s what Google and OpenAI say merchants should share, plus a simple checklist.</li>\n<li><a href=\"/blog/trust-led-categories-evidence-ai-can-check/\">Trust-led brands and AI answers: evidence engines can check</a>. When a buyer asks AI whether a hospital, bank or school can be trusted, evidence decides the answer. Here is what Google says about trust, and a simple plan.</li>\n</ul>"
       }
     ],
     "faqs": [
@@ -4718,6 +4718,267 @@
       "modified": "2026-12-16",
       "minutes": "15",
       "category": "Comparison",
+      "glyph": "scan",
+      "author": "Abhay Desai",
+      "author_name": "Abhay Desai",
+      "author_role": ""
+    }
+  },
+  {
+    "path": "/blog/how-optimizer360-increases-ai-visibility/",
+    "title": "How We Increase Brand AI Visibility: Platform + Team",
+    "h1_title": "From Invisible to Cited: How Optimizer360 Increases a Brand's AI Visibility",
+    "description": "See how Optimizer360 helps increase brand AI visibility: our platform finds the gaps, six specialist teams fix them, and weekly data shows what moved.",
+    "keywords": [
+      "increase brand AI visibility",
+      "how to improve AI visibility",
+      "AI visibility platform",
+      "GEO agency process",
+      "AI citation rate",
+      "AI share of voice",
+      "AI visibility managed service"
+    ],
+    "schema": "Article",
+    "eyebrow": "Blog · Guide",
+    "h1": "From Invisible to Cited: How Optimizer360 Increases a Brand's AI Visibility",
+    "lede": "See how Optimizer360 helps increase brand AI visibility: our platform finds the gaps, six specialist teams fix them, and weekly data shows what moved.",
+    "answer": "Optimizer360 increases brand AI visibility by pairing its own platform with six specialist teams. The platform, Optimizer GEO, asks AI engines your buyers' questions and records who gets named and which sources get cited. The teams fix the gaps it finds. Then the same questions are asked again, week after week, to see what moved.",
+    "sections": [
+      {
+        "type": "prose",
+        "html": "<ul><li>Every programme starts with a Week-1 baseline across eight AI engines: ChatGPT, Gemini, Claude, Grok, Perplexity, Kimi, Microsoft Copilot and Google AI Overviews.</li><li>The platform finds and ranks the gaps. People write the pages, correct the facts, earn the coverage and reply to the reviews.</li><li>Progress is read through five measures: visibility score, citation rate, share of voice, sentiment and prompts ranked.</li><li>One residential developer in India went from a visibility score of 32% to 58% across eight engines in under 2.5 months.</li></ul>\n<p>Here is how that works, from the day AI doesn't know you to the day it names you. There are four steps: Scan, Diagnose, Fix and Prove.</p>",
+        "h2": "Key takeaways"
+      },
+      {
+        "type": "prose",
+        "html": "<p>A brand is invisible in AI when buyers ask an engine who to consider and the answer leaves it out. Nothing in your analytics tells you it happened.</p>\n<p>Picture Aurelia Homes, a fictional developer we use in our demos. It has finished projects on time for years. Its website is good. It ranks on Google for its own name and a few local searches.</p>\n<p>One evening a buyer types this into ChatGPT:</p>\n<blockquote><p>\"Which developers in my city are known for delivering flats on time?\"</p></blockquote>\n<p>The answer lists four names. Aurelia isn't one of them. The buyer opens two of the four websites, books a site visit and moves on. Aurelia's marketing head never sees a lost lead, because there was no click, no form and no call.</p>\n<p>It helps to separate two problems here, because they need different fixes:</p>\n<ul><li><strong>A mention</strong> is your brand named in the answer.</li><li><strong>A citation</strong> is your page used as a source for the answer.</li></ul>\n<p>You can have one without the other. An engine can recommend you while quoting a property portal, or quote your guide without saying who wrote it. Our piece on <a href=\"/blog/mentioned-vs-cited/\">mentioned versus cited</a> covers all four combinations.</p>\n<p>Both matter more as clicks shrink. Pew Research Center studied Google users' browsing in March 2025 and found they <a href=\"https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/\" rel=\"noopener\">clicked a search result in 8% of visits when an AI summary appeared, against 15% when it didn't</a>. If the answer is where the decision starts, you want to be in the answer.</p>",
+        "h2": "The problem: a buyer asks AI for a shortlist. Your name isn't there."
+      },
+      {
+        "type": "prose",
+        "html": "<p>The first job, in Week 1, is a baseline: a dated record of what each AI engine says when buyers ask about your category. Every later result is compared with it, so nobody has to argue from memory about whether things improved.</p>\n<p>Many teams check AI visibility by typing a few questions into ChatGPT. That is a fine way to get worried and a poor way to make a plan. Answers change between engines, and they change from one day to the next.</p>\n<p><a href=\"/platform/\">The Optimizer GEO platform</a> does the asking at scale, with up to 1,000 prompts per brand per day. For each answer it stores:</p>\n<ul><li>who was named, and in what order</li><li>which pages were cited</li><li>how the brand was described</li><li>the engine and the date</li></ul>\n<p>Each engine is measured on its own. A brand can be strong in Perplexity and missing from Gemini, and one blended average would hide that.</p>\n<h3>Where do the questions come from?</h3>\n<p>AI engines don't publish search volumes for prompts, so we don't pretend to know them. The GEO strategy team builds the question set from four places: your SEO data, the enquiries your customers already send, a map of your category, and what the engines return in the live baseline.</p>\n<p>For Aurelia, that means \"developers known for on-time delivery\" goes in, along with questions about possession dates, RERA registration, resale value and how Aurelia compares with its rivals. These are the questions a buyer asks before calling a sales office.</p>",
+        "h2": "Step 1, Scan: we find out what AI really says about you"
+      },
+      {
+        "type": "prose",
+        "html": "<p>AI usually names a competitor because it can find clearer, better-supported evidence about them. The diagnosis stage finds out which evidence, and where it lives.</p>\n<p>Three views on the platform do most of this work:</p>\n<ol><li><strong>Search capture</strong> shows the web searches an engine ran before answering, and whether your pages were used, seen or never found.</li><li><strong>The competitor heatmap</strong> shows who appears for which question, on which engine, and in what position.</li><li><strong>The foundations check</strong> shows which AI crawlers can reach your site, which sitemaps they find, and the facts your content must not contradict.</li></ol>\n<p>\"Never found\" and \"seen but not used\" look identical from outside. They are different problems. The first is often about access or a page that doesn't exist. The second usually means the page exists but doesn't answer the question well enough to quote.</p>\n<p>We then score the brand out of 10 on eight areas: brand recognition, trust, entity accuracy, technical readiness, share of answer, location authority, discovery and comparisons. The low scores show where to look first.</p>\n<p>Back to our example. Aurelia's delivery record turns out to be real but unreadable. It sits inside a brochure PDF. Two portals show an old possession date. Meanwhile, a rival has a plain page listing every project, its promised date and its handover date. The engine wasn't being unfair. It used what it could check.</p>\n<h3>Which questions should you win first?</h3>\n<p>Start with the questions that buyers care about and that you can realistically win. Trying to fix every gap at once spreads the work thin and makes the results hard to read.</p>\n<p>We rank the question set by demand and winnability, then sort it into three bands:</p>",
+        "h2": "Step 2, Diagnose: why is AI naming your competitor instead?"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Band",
+          "What it means",
+          "What we do"
+        ],
+        "rows": [
+          [
+            "<strong>Own</strong>",
+            "You already have a strong claim and buyers are asking",
+            "Secure these answers first"
+          ],
+          [
+            "<strong>Build</strong>",
+            "Buyers are asking, but your evidence is thin",
+            "Create pages and earn outside proof"
+          ],
+          [
+            "<strong>Monitor</strong>",
+            "Low demand, or a rival's lead is hard to close for now",
+            "Track it and revisit when it changes"
+          ]
+        ]
+      },
+      {
+        "type": "prose",
+        "html": "<p>Aurelia's on-time delivery question goes straight into <strong>Own</strong>. The claim is true, the records exist and buyers ask about it. The work is to make the proof visible.</p>\n<p>The platform turns these gaps into an action queue, ranked by likely impact. Now there is a list. The next step decides whether the list is worth anything.</p>"
+      },
+      {
+        "type": "prose",
+        "html": "<p>Finding a gap doesn't close it. In this step, six specialist teams take the action queue and ship the fixes, and each one is logged with the date it went live.</p>\n<p>This is where many AI visibility projects stall. The report is good and everyone agrees with it. Then it joins the backlog behind a website migration and a product launch. We built the company around this step, so the people who read the data also do the work.</p>",
+        "h2": "Step 3, Fix: the dashboard stops here and our team starts"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Team",
+          "What they take on"
+        ],
+        "rows": [
+          [
+            "<strong>Brand strategy</strong>",
+            "Agrees the story and the facts the brand should be known for"
+          ],
+          [
+            "<strong>GEO strategy</strong>",
+            "Builds the question set, reads the AI answers, sets priorities"
+          ],
+          [
+            "<strong>Technical</strong>",
+            "Fixes schema, site structure and crawler access"
+          ],
+          [
+            "<strong>Content</strong>",
+            "Writes answer-first pages, FAQs, guides and community answers"
+          ],
+          [
+            "<strong>Digital PR</strong>",
+            "Earns press, list placements and coverage"
+          ],
+          [
+            "<strong>Programme management</strong>",
+            "Runs the plan, the sign-offs and the weekly reporting"
+          ]
+        ]
+      },
+      {
+        "type": "prose",
+        "html": "<p>You can read more about <a href=\"/about/\">what our six teams do</a> on the About page.</p>\n<h3>What happens on your own site?</h3>\n<p>We make your strongest facts easy to find, read and quote. That means pages that answer the question in the opening lines, with figures and named sources behind the claims.</p>\n<p>There is research behind this approach. A study presented at KDD 2024 tested ways to raise a page's visibility in AI-generated answers. <a href=\"https://arxiv.org/html/2311.09735v3\" rel=\"noopener\">Adding quotations, statistics and cited sources worked best, with the top method about 41% above the baseline on one measure</a>. Keyword stuffing scored below the baseline.</p>\n<p>For Aurelia, the brochure PDF becomes a delivery-record page. It lists each project, its RERA number, the promised date and the handover date. The same facts go into schema, so machines read them the same way people do.</p>\n<h3>What happens everywhere else?</h3>\n<p>AI engines also lean on what other people say about you, so a good website isn't enough. Our teams work on the sources that shape the answer:</p>\n<ul><li><strong>Listings and profiles:</strong> we fix wrong dates, addresses and descriptions.</li><li><strong>Reviews:</strong> real customer reviews get a public reply.</li><li><strong>Reddit and Quora:</strong> we answer openly as the brand.</li><li><strong>Wikipedia:</strong> we request factual corrections on the talk page, with sources.</li><li><strong>Press and \"best of\" lists:</strong> we pitch real stories and data.</li><li><strong>Video:</strong> walkthroughs are published with transcripts that engines can read.</li></ul>\n<p>Aurelia's two outdated portal listings get corrected here. It is a small job, but until it is done, the brand's own page and the portals disagree, and an engine has to choose which one to believe.</p>\n<p>Nothing goes live without sign-off from your brand, legal and regulatory people. In India, that includes RERA, ASCI and SEBI checks where they apply.</p>"
+      },
+      {
+        "type": "prose",
+        "html": "<p>You know a fix worked when the same questions, asked on the same engines, return a better answer than they did in Week 1. After a fix is published and crawled, we measure again and report the change every week.</p>\n<p>Because every fix has a date, the report can place the work beside the movement. If citations rise after the delivery-record page is crawled, that's a useful signal. If nothing moves, that's useful too, and the next fix changes.</p>\n<h3>How are the numbers worked out?</h3>\n<p>Say we track 50 questions on 8 engines. One full round gives 400 answers.</p>",
+        "h2": "Step 4, Prove: we ask the same questions again"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Measure",
+          "How it is calculated",
+          "Example"
+        ],
+        "rows": [
+          [
+            "<strong>Visibility score</strong>",
+            "Answers that name you ÷ all tracked answers",
+            "120 of 400 = 30%"
+          ],
+          [
+            "<strong>Citation rate</strong>",
+            "Answers that cite your own pages ÷ all tracked answers",
+            "40 of 400 = 10%"
+          ],
+          [
+            "<strong>Share of voice</strong>",
+            "Your mentions ÷ mentions of you and your tracked rivals",
+            "120 of 600 = 20%"
+          ],
+          [
+            "<strong>Sentiment</strong>",
+            "Whether engines describe you positively, neutrally or negatively",
+            "Read engine by engine"
+          ],
+          [
+            "<strong>Prompts ranked</strong>",
+            "Tracked questions where you now appear",
+            "22 of 50"
+          ]
+        ]
+      },
+      {
+        "type": "prose",
+        "html": "<p>Read them together. If visibility rises while citation rate stays flat, AI is naming you but relying on someone else's page to do it. If citation rate rises and share of voice doesn't, your pages are useful but your rivals still get the recommendation.</p>\n<h3>Does AI visibility lead to business?</h3>\n<p>That is the question a CMO gets asked in the boardroom, so we report on two scoreboards. The first covers AI answers. The second covers SEO and the enquiries you receive through your own channels. The teams go through the numbers with your CMO each week, and leadership gets a monthly view.</p>"
+      },
+      {
+        "type": "prose",
+        "html": "<p>A residential developer in India raised its visibility score from 32% to 58% across eight AI engines in under 2.5 months with Optimizer360. It now appears for 80 to 90 tracked buyer questions. Citation rate, share of voice and sentiment rose as well.</p>\n<p>Aurelia is made up. This developer is not. We keep client names private, but the work is easy to describe:</p>\n<ul><li><strong>On the site:</strong> buyer guides that open with the answer, project pages with RERA numbers and possession dates, FAQ and comparison pages, and schema for every project.</li><li><strong>In communities:</strong> open, brand-attributed answers on Reddit and Quora, and replies to reviews on Google and property portals.</li><li><strong>In reference sources:</strong> sourced Wikipedia corrections through the talk page, a clean Wikidata entry and corrected Google Business Profiles.</li><li><strong>In press and video:</strong> property and business media coverage, \"best of\" lists, local area guides and site walkthroughs with transcripts.</li></ul>\n<p>The site work gave engines something to quote. The outside work gave them more places to confirm it.</p>\n<p>How far and how fast a brand moves depends on its category and where it starts. You can read <a href=\"/results/real-estate-ai-visibility/\">the full real-estate case study</a> for the details.</p>\n<p>A good result doesn't mean the work is over. Rivals publish, engines change and old facts come back. The platform keeps scanning daily and flags when an answer drifts, so a lost position shows up in the report before it shows up in your pipeline.</p>",
+        "h2": "The result: how one real brand went from 32% to 58%"
+      },
+      {
+        "type": "prose",
+        "html": "<p>The platform measures, our teams do the work, and you hold the facts and the final say. Here is the full handoff.</p>",
+        "h2": "Who does what: the platform, our team and you"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Step",
+          "Optimizer GEO platform",
+          "Optimizer360 team",
+          "You"
+        ],
+        "rows": [
+          [
+            "<strong>Scan</strong>",
+            "Asks buyer questions on 8 engines and stores every answer",
+            "Builds the question set",
+            "Share customer enquiries and SEO data"
+          ],
+          [
+            "<strong>Diagnose</strong>",
+            "Shows rivals, cited sources and crawler access",
+            "Scores 8 readiness areas and sets priorities",
+            "Confirm the facts and goals"
+          ],
+          [
+            "<strong>Fix</strong>",
+            "Ranks gaps and logs each fix by date",
+            "Ships pages, schema, PR, corrections and replies",
+            "Approve before anything goes live"
+          ],
+          [
+            "<strong>Prove</strong>",
+            "Re-measures and flags drift",
+            "Explains what moved and what comes next",
+            "Review weekly and decide direction"
+          ]
+        ]
+      },
+      {
+        "type": "prose",
+        "html": "<p>Take away the platform and the team is guessing. Take away the team and the platform is a very accurate list of things nobody has done.</p>"
+      },
+      {
+        "type": "prose",
+        "html": "<p>We won't guarantee a ranking, a fixed position in ChatGPT or a set number of mentions. The engines decide what they say, and nobody outside them can sell you a place in the answer.</p>\n<p>We also won't write fake reviews, pose as customers on Reddit or slip promotional edits into Wikipedia. Those shortcuts put your reputation at risk in the very places AI looks for trust. What we can do is make the true things about your brand easier to find, check and repeat.</p>",
+        "h2": "What won't we do to get you there?"
+      },
+      {
+        "type": "prose",
+        "html": "<p>Start with the smallest step that gives you a clear answer. There are three ways in:</p>\n<ol><li><strong>Baseline first.</strong> One Week-1 measurement, a readiness scorecard, a ranked map of buyer questions and a costed plan.</li><li><strong>Your strongest questions first.</strong> We secure the answers where you already have a good claim, then widen.</li><li><strong>A one-quarter pilot.</strong> We work on your priority questions, report monthly on both scoreboards, and you make a go or stop decision at month 3.</li></ol>\n<p>If you only want to know where you stand today, <a href=\"/contact/\">request a free AI audit</a>. It shows which engines name you, who they name instead, the sources they trust and what to fix first.</p>\n<p>Somewhere, a buyer is asking for a shortlist in your category. It's worth finding out who's on it.</p>",
+        "h2": "Where do you start?"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How does Optimizer360 increase a brand's AI visibility?",
+        "a": "Optimizer360 follows four steps: Scan, Diagnose, Fix and Prove. Its Optimizer GEO platform tracks buyer questions across eight AI engines and ranks the gaps. Six specialist teams then fix them through content, schema, digital PR, reviews and source corrections. The same questions are measured again every week against a Week-1 baseline."
+      },
+      {
+        "q": "How long does it take to improve AI visibility?",
+        "a": "It depends on your category, your starting point and the sources AI engines already trust. One residential developer in India moved from 32% to 58% visibility across eight engines in under 2.5 months. If you want a fixed checkpoint, a one-quarter pilot ends with a go or stop decision at month 3."
+      },
+      {
+        "q": "Do I need an AI visibility tool or an agency?",
+        "a": "Choose a tool if you have writers, developers and PR people with time to act on the data. Choose an agency if the work keeps stalling after the report. Optimizer360 combines both: its own tracking platform, and the teams that publish the fixes and measure them again."
+      },
+      {
+        "q": "How do I increase my citation rate in ChatGPT?",
+        "a": "Find the questions where ChatGPT cites other sites, then see what those pages answer that yours don't. Publish a page that answers the question in its first lines, with specific facts and named sources. Make sure AI crawlers can reach it, get the same facts corrected on outside sites, and then measure again."
+      },
+      {
+        "q": "What is a good AI share of voice?",
+        "a": "There is no universal benchmark, because share of voice depends on which rivals and questions you track. Compare yourself with your own Week-1 baseline and with the rivals your buyers actually shortlist. Keep the question set the same each time, or the number will change for reasons unrelated to your work."
+      },
+      {
+        "q": "Can anyone guarantee that ChatGPT will recommend my brand?",
+        "a": "No. AI engines decide what they say, and their answers change. An honest partner can guarantee the work: a dated baseline, fixes that go live, and a regular report on what moved. Be careful with anyone who promises a fixed position or a set number of mentions."
+      }
+    ],
+    "related": [
+      "/blog/mentioned-vs-cited/",
+      "/blog/what-an-ai-visibility-audit-includes/",
+      "/blog/is-optimizer360-right-for-your-brand/",
+      "/blog/best-geo-companies-india-enterprises/",
+      "/blog/generative-engine-optimization/",
+      "/platform/",
+      "/solutions/geo/"
+    ],
+    "article": {
+      "published": "2026-12-17",
+      "modified": "2026-12-21",
+      "minutes": "12",
+      "category": "Guide",
       "glyph": "scan",
       "author": "Abhay Desai",
       "author_name": "Abhay Desai",
