@@ -318,6 +318,7 @@ def head(title, desc, path, extra_ld="", og_type="website", noindex=False, extra
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{esc(full)}</title>
+  <meta name="msvalidate.01" content="2E915144B98B37938B3C748C60814953">
   <meta name="description" content="{esc(desc)}">
   <meta name="robots" content="{robots}">
   <link rel="canonical" href="{url}">
